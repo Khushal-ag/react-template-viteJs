@@ -68,8 +68,8 @@ devDependencies:
     specifier: ^0.8.1
     version: 0.8.1(@ianvs/prettier-plugin-sort-imports@4.7.1)(prettier@3.9.10)
   tailwind-merge:
-    specifier: ^2.6.1
-    version: 2.6.1
+    specifier: ^3.7.3
+    version: 3.7.3
   tailwindcss:
     specifier: ^3.4.19
     version: 3.4.19
@@ -5252,8 +5252,8 @@ packages:
       tailwindcss: 3.4.19
     dev: true
 
-  /tailwind-merge@2.6.1:
-    resolution: {integrity: sha512-Oo6tHdpZsGpkKG88HJ8RR1rg/RdnEkQEfMoEk2x1XRI3F1AxeU+ijRXpiVUF4UbLfcxxRGw6TbUINKYdWVsQTQ==}
+  /tailwind-merge@3.7.3:
+    resolution: {integrity: sha512-mso1nJGehpi+6B8vjy21KqSBRiH07O2gTohSaf7TjbNTYRtT8CHqKJ+6IykDEhfE8e1UpKX7Cx5WjL3QI7jbrQ==}
     dev: true
 
   /tailwindcss@3.4.19:
